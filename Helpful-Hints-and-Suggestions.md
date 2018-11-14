@@ -5,7 +5,7 @@ This application uses the [webpacker](https://github.com/rails/webpacker).  Docu
 
 This project comes with an example component for use, if desired.  It can be found in `app/javascript/pages/home/index.jsx`.  
 
-## Creating Non-React Javascript Files
+### Creating Non-React Javascript Files
 If not using react for front end components, vanilla javascript files can be placed in either the `javascript` directory or the asset pipeline folder under `app/assets/javascripts`.  
 
 If the former is used, webpack will process the javascript.  If the latter is chosen, sprockets will be used to process the javascript.  Use whichever directory feels most appropriate. 
