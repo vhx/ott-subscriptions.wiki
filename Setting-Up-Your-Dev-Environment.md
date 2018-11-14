@@ -17,12 +17,10 @@ Clone this repo and `cd` into it.  Then on the command line, run the following:
 
 ```
 bundle install
-
 ```
 then:
 ```
 webpack::install
-
 ```
 We use Webpack for the front end JS aspects (transpiling, rendering, etc) and rails for the backend aspects.
 
@@ -33,12 +31,10 @@ Once this repo is installed and while in the repository, on the command line run
 
 ```
 rails s
-
 ```
 
 From there, the application can be viewed by typing into the URL bar:
 
 ```
 localhost:3000
-
 ```
