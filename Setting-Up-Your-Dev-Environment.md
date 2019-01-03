@@ -24,6 +24,8 @@ webpack::install
 ```
 We use Webpack for the front end JS aspects (transpiling, rendering, etc) and rails for the backend aspects.
 
+### Sample Data
+There is a `sample_data.json` in the root directory. Please use this to seed your database models.
 
 ### Starting the local server
 
